@@ -1,0 +1,17 @@
+{
+  "name": "my-next-electron-app",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix next\" \"wait-on http://localhost:3000 && NODE_ENV=development npm start --prefix electron\"",
+    "build": "npm run build --prefix next",
+    "start": "NODE_ENV=production npm run start --prefix electron"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "wait-on": "^7.0.1"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "zustand": "^5.0.8"
+  }
+}
