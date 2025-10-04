@@ -2,10 +2,15 @@ git clone https://github.com/W3M-medya/dentist-project
 
 1 . adım 
   cd  arayüz 
-  npm install
-  npm run dev 
-
-
+ daha sonra
+    cd electro
+      npm install
+      npm run dev 
+sonra farklı bir terminalde 
+  cd .. 
+    cd next
+    npm i 
+    npm run dev && npm start 
 
 2. adım 
 cd .. 
