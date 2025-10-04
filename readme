@@ -11,4 +11,13 @@ git clone https://github.com/W3M-medya/dentist-project
 cd .. 
 npm install 
 npm run dev & npm start 
+
+
+
+
+
+
+kendinize branch açmanız gerek 
+  bilgisayarda git yüklü olması lazım kontrol için git -v eğer 1.2.3 tarzı bi değer dönerse sorun yok dönmezse git indirmeniz gerek
+  git switch -c branchAdı   --> branchAdı alanınıza kendi adınızı girmeniz yeterli 
   
