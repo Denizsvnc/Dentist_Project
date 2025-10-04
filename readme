@@ -1,0 +1,14 @@
+git clone https://github.com/W3M-medya/dentist-project
+
+1 . adım 
+  cd  arayüz 
+  npm install
+  npm run dev 
+
+
+
+2. adım 
+cd .. 
+npm install 
+npm run dev & npm start 
+  
