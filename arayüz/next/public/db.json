@@ -1,0 +1,170 @@
+{
+  "patients": [
+    {
+      "id": "1",
+      "name": "Ahmet Yılmaz",
+      "phone": "0532 123 45 67",
+      "email": "ahmet@example.com",
+      "age": 35,
+      "status": "active"
+    },
+    {
+      "id": "2",
+      "name": "Ayşe Demir",
+      "phone": "0533 234 56 78",
+      "email": "ayse@example.com",
+      "age": 28,
+      "status": "active"
+    },
+    {
+      "id": "3",
+      "name": "Mehmet Kaya",
+      "phone": "0534 345 67 89",
+      "email": "mehmet@example.com",
+      "age": 42,
+      "status": "inactive"
+    },
+    {
+      "id": "4",
+      "name": "Fatma Şahin",
+      "phone": "0535 456 78 90",
+      "email": "fatma@example.com",
+      "age": 31,
+      "status": "active"
+    },
+    {
+      "id": "5",
+      "name": "Ali Öztürk",
+      "phone": "0536 567 89 01",
+      "email": "ali@example.com",
+      "age": 45,
+      "status": "active"
+    },
+    {
+      "id": "6",
+      "name": "Zeynep Arslan",
+      "phone": "0537 678 90 12",
+      "email": "zeynep@example.com",
+      "age": 26,
+      "status": "active"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "1",
+      "patientId": "1",
+      "patientName": "Ahmet Yılmaz",
+      "date": "2024-12-20",
+      "time": "10:00",
+      "complaint": "Diş ağrısı",
+      "procedure": "Kontrol ve muayene"
+    },
+    {
+      "id": "2",
+      "patientId": "2",
+      "patientName": "Ayşe Demir",
+      "date": "2024-12-21",
+      "time": "14:30",
+      "complaint": "Temizlik",
+      "procedure": "Diş temizliği"
+    },
+    {
+      "id": "3",
+      "patientId": "4",
+      "patientName": "Fatma Şahin",
+      "date": "2024-12-22",
+      "time": "09:00",
+      "complaint": "Dolgu",
+      "procedure": "Diş dolgusu"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "1",
+      "name": "Dr. Mehmet Özkan",
+      "phone": "0532 111 22 33",
+      "email": "mehmet.ozkan@example.com",
+      "specialization": "Ortodonti",
+      "experience": 10,
+      "status": "active"
+    },
+    {
+      "id": "2",
+      "name": "Dr. Ayşe Yıldız",
+      "phone": "0533 222 33 44",
+      "email": "ayse.yildiz@example.com",
+      "specialization": "Protez",
+      "experience": 8,
+      "status": "active"
+    },
+    {
+      "id": "3",
+      "name": "Dr. Ali Demir",
+      "phone": "0534 333 44 55",
+      "email": "ali.demir@example.com",
+      "specialization": "Endodonti",
+      "experience": 12,
+      "status": "active"
+    },
+    {
+      "id": "4",
+      "name": "Dr. Fatma Kaya",
+      "phone": "0535 444 55 66",
+      "email": "fatma.kaya@example.com",
+      "specialization": "Periodontoloji",
+      "experience": 6,
+      "status": "active"
+    }
+  ],
+  "bills": [
+    {
+      "id": "1",
+      "invoiceNumber": "FAT-2024-001",
+      "patientId": "1",
+      "patientName": "Ahmet Yılmaz",
+      "date": "2024-12-20",
+      "amount": 1500,
+      "status": "paid",
+      "description": "Diş temizliği ve kontrol",
+      "paymentMethod": "Nakit",
+      "paymentDate": "2024-12-20"
+    },
+    {
+      "id": "2",
+      "invoiceNumber": "FAT-2024-002",
+      "patientId": "2",
+      "patientName": "Ayşe Demir",
+      "date": "2024-12-21",
+      "amount": 2500,
+      "status": "paid",
+      "description": "Dolgu işlemi",
+      "paymentMethod": "Kredi Kartı",
+      "paymentDate": "2024-12-21"
+    },
+    {
+      "id": "3",
+      "invoiceNumber": "FAT-2024-003",
+      "patientId": "4",
+      "patientName": "Fatma Şahin",
+      "date": "2024-12-22",
+      "amount": 3000,
+      "status": "pending",
+      "description": "Kanal tedavisi",
+      "paymentMethod": "",
+      "paymentDate": ""
+    },
+    {
+      "id": "4",
+      "invoiceNumber": "FAT-2024-004",
+      "patientId": "5",
+      "patientName": "Ali Öztürk",
+      "date": "2024-12-19",
+      "amount": 1800,
+      "status": "paid",
+      "description": "Muayene ve röntgen",
+      "paymentMethod": "Banka Transferi",
+      "paymentDate": "2024-12-19"
+    }
+  ]
+}
+

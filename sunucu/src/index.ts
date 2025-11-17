@@ -16,7 +16,12 @@ app.use("/api/users", userRouter);
 const PORT = process.env.PORT || 4000;
 
 (async () => {
-  await mongooseConnect();
+  try {
+    await mongooseConnect();
+  } catch (err) {
+    console.warn("MongoDB bağlantısı başarısız, sunucu MongoDB olmadan devam ediyor...");
+  }
+  
   app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
   });

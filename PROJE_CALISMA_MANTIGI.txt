@@ -1,0 +1,10 @@
+DENTIST PROJECT - ÇALIŞMA MANTIĞI
+==========================================
+
+Backend (sunucu/): Express + TypeScript, port 4000 - Kullanıcı authentication için REST API sağlar, MongoDB opsiyonel.
+
+Frontend (arayüz/next/): Next.js + Material-UI, port 3000 - Tüm UI bileşenleri, db.json'dan veri okur, Zustand ile state yönetimi.
+
+Electron (arayüz/electron/): Desktop uygulama - Next.js dev server'ı (localhost:3000) kullanır, development modunda otomatik açılır.
+
+Authentication: Zustand store + localStorage, 3 saatlik oturum, AuthGuard korumalı sayfaları kontrol eder.

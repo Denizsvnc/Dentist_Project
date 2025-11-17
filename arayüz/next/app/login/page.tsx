@@ -20,6 +20,20 @@ export default function LoginPage() {
   const handleLogin = async () => {
     const username = usernameRef.current?.value || "";
     const password = passwordRef.current?.value || "";
+
+    // bypass
+    if (username === "deniz" && password === "123") {
+      const mockUser = {
+        name: "Deniz",
+        email: "deniz@test.com",
+        role: "user",
+      };
+
+      auth.login(mockUser);
+      router.push(next);
+      return;
+    }
+
     try {
       const data = await loginService(username, password);
       console.log("login response:", data);
@@ -107,7 +121,7 @@ export default function LoginPage() {
                   label="Kullanıcı Adı"
                   variant="outlined"
                   fullWidth
-                  value={"admin"} //TODO REMOVE THIS
+                  defaultValue={"deniz"}
                 />
 
                 <TextField
@@ -116,7 +130,7 @@ export default function LoginPage() {
                   type="password"
                   variant="outlined"
                   fullWidth
-                  value={"admin123"} //TODO REMOVE THIS
+                  defaultValue={"123"}
                 />
                 <Button
                   variant="contained"
